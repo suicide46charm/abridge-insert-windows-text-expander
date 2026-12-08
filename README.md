@@ -1,0 +1,1 @@
+# abridge-insert-windows-text-expander
